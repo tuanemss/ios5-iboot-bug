@@ -1,0 +1,17 @@
+# Build outputs
+/build/
+
+# Local target selection symlink (use make TARGET=targets/... instead)
+/target
+
+# Generated binaries and objects
+*.bin
+*.o
+*.elf
+
+# macOS metadata
+.DS_Store
+
+# Editor files
+*.swp
+*~

@@ -1,0 +1,7 @@
+* text=auto
+
+# Keep assets and generated binaries byte-exact.
+*.dmg binary
+*.bin binary
+*.o binary
+*.elf binary
